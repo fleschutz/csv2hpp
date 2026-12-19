@@ -25,6 +25,6 @@ CSV2HPP Converter
 * Open an [Issue](https://github.com/fleschutz/csv2hpp/issues) if you encounter bugs or have feature ideas.
 * Create a [Pull Request](https://github.com/fleschutz/csv2hpp/pulls) if you'd like to improve something.
 
-📜 License & Copyright
------------------------
+📜 License
+----------
 *csv2hpp* is released under the MIT license. [LICENSE](https://github.com/fleschutz/csv2hpp/blob/main/LICENSE) carries the full text.
