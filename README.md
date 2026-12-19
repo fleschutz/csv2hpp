@@ -27,4 +27,4 @@ CSV2HPP Converter
 
 📜 License & Copyright
 -----------------------
-This open source project is licensed under the CC0-1.0 license. All trademarks are the property of their respective owners.
+*csv2hpp* is released under the MIT license. [LICENSE](https://github.com/fleschutz/csv2hpp/blob/main/LICENSE) carries the full text.
