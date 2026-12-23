@@ -27,4 +27,4 @@ CSV2HPP Converter
 
 📜 License
 ----------
-*csv2hpp* is released under the MIT license. [LICENSE](https://github.com/fleschutz/csv2hpp/blob/main/LICENSE) carries the full text.
+*csv2hpp* is Free and Open Source under the permissive [MIT License](https://github.com/fleschutz/csv2hpp/blob/main/LICENSE).
